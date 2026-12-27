@@ -667,6 +667,7 @@ nav a{
     border-radius: 25px;
     text-align: center;
     transition: 0.4s ease;
+    cursor: pointer;
 }
 
 .service-card i {
